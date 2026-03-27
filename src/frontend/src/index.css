@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+
+    /* Teal SaaS palette */
+    --background: 0.955 0.008 220; /* #EEF2F3 light gray */
+    --foreground: 0.22 0.022 210; /* #1E2A2E near-black */
+    --card: 1 0 0; /* white */
+    --card-foreground: 0.22 0.022 210;
+    --popover: 1 0 0;
+    --popover-foreground: 0.22 0.022 210;
+    --primary: 0.52 0.11 183; /* #1F7E79 teal */
+    --primary-foreground: 1 0 0;
+    --secondary: 0.95 0.008 220;
+    --secondary-foreground: 0.22 0.022 210;
+    --muted: 0.93 0.01 220;
+    --muted-foreground: 0.55 0.028 220; /* #6B7C83 */
+    --accent: 0.92 0.02 183;
+    --accent-foreground: 0.52 0.11 183;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 1 0 0;
+    --border: 0.91 0.01 220; /* #DDE5E7 */
+    --input: 0.91 0.01 220;
+    --ring: 0.52 0.11 183;
+
+    /* Charts */
+    --chart-1: 0.52 0.11 183;
+    --chart-2: 0.62 0.14 152;
+    --chart-3: 0.55 0.08 200;
+    --chart-4: 0.7 0.12 183;
+    --chart-5: 0.4 0.09 183;
+
+    /* Sidebar: deep teal */
+    --sidebar: 0.35 0.065 200; /* #224B52 */
+    --sidebar-foreground: 0.92 0.012 200;
+    --sidebar-primary: 0.52 0.11 183;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.3 0.055 200; /* darker teal for active */
+    --sidebar-accent-foreground: 1 0 0;
+    --sidebar-border: 0.3 0.04 200;
+    --sidebar-ring: 0.52 0.11 183;
+
+    /* Custom tokens */
+    --delta-bg: 0.95 0.05 152;
+    --delta-text: 0.62 0.14 152;
+    --status-delivered-bg: 0.92 0.05 152;
+    --status-delivered-text: 0.55 0.14 152;
+    --status-sent-bg: 0.92 0.04 183;
+    --status-sent-text: 0.45 0.1 183;
+    --status-read-bg: 0.91 0.04 240;
+    --status-read-text: 0.42 0.12 240;
+    --status-failed-bg: 0.93 0.04 27;
+    --status-failed-text: 0.55 0.18 27;
+    --status-pending-bg: 0.93 0 0;
+    --status-pending-text: 0.5 0 0;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  }
+}
